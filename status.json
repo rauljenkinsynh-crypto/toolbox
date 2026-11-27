@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-11-27T13:28:13.482680Z",
+  "updated_at": "2026-11-27T13:33:03.888126Z",
   "checks": {
     "parallel": {
       "status": "ok",
       "detail": "search ok, cost $0.0000",
-      "checked_at": "2026-11-27T13:28:13.482680Z"
+      "checked_at": "2026-11-27T13:33:03.888126Z"
     },
     "gemini": {
       "status": "ok",
       "detail": "models list ok, key valid",
-      "checked_at": "2026-11-27T13:28:13.482680Z"
+      "checked_at": "2026-11-27T13:33:03.888126Z"
     },
-    "scrapling[fetchers]": {
+    "scrapling": {
       "status": "ok",
       "detail": "fetch 200, 10 quotes",
-      "checked_at": "2026-11-27T13:28:13.482680Z"
+      "checked_at": "2026-11-27T13:33:03.888126Z"
     }
   },
   "github": {
     "D4Vinci/Scrapling": {
-      "stars": 106210,
+      "stars": 106211,
       "latest_release": "v0.5.1"
     },
     "google-gemini/gemini-api-cli": {
@@ -55,11 +55,11 @@
       "latest_release": "0.24.4"
     },
     "harry0703/MoneyPrinterTurbo": {
-      "stars": 145944,
+      "stars": 145945,
       "latest_release": "v1.3.11"
     },
     "OpenBMB/VoxCPM": {
-      "stars": 43039,
+      "stars": 43040,
       "latest_release": "2.0.3"
     },
     "Ye-Yu-Mo/chanlun_pine": {
@@ -67,7 +67,7 @@
       "latest_release": ""
     },
     "meta/astryx": {
-      "stars": 33464,
+      "stars": 33465,
       "latest_release": "v0.7.17"
     },
     "agentpit-io/hunter-community": {
