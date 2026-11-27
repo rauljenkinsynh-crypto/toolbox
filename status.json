@@ -1,29 +1,29 @@
 {
-  "updated_at": "2026-11-27T13:24:35.962737Z",
+  "updated_at": "2026-11-27T13:28:13.482680Z",
   "checks": {
     "parallel": {
       "status": "ok",
       "detail": "search ok, cost $0.0000",
-      "checked_at": "2026-11-27T13:24:35.962737Z"
+      "checked_at": "2026-11-27T13:28:13.482680Z"
     },
     "gemini": {
       "status": "ok",
       "detail": "models list ok, key valid",
-      "checked_at": "2026-11-27T13:24:35.962737Z"
+      "checked_at": "2026-11-27T13:28:13.482680Z"
     },
-    "scrapling": {
-      "status": "fail",
-      "detail": "No module named 'curl_cffi'",
-      "checked_at": "2026-11-27T13:24:35.962737Z"
+    "scrapling[fetchers]": {
+      "status": "ok",
+      "detail": "fetch 200, 10 quotes",
+      "checked_at": "2026-11-27T13:28:13.482680Z"
     }
   },
   "github": {
     "D4Vinci/Scrapling": {
-      "stars": 106208,
+      "stars": 106210,
       "latest_release": "v0.5.1"
     },
     "google-gemini/gemini-api-cli": {
-      "stars": 4099,
+      "stars": 4100,
       "latest_release": "v0.5.0"
     },
     "TauricResearch/TradingAgents": {
@@ -67,7 +67,7 @@
       "latest_release": ""
     },
     "meta/astryx": {
-      "stars": 33462,
+      "stars": 33464,
       "latest_release": "v0.7.17"
     },
     "agentpit-io/hunter-community": {
@@ -79,7 +79,7 @@
       "latest_release": "v2.0.0"
     },
     "CzzzzzzJ/mdldm-maitian": {
-      "stars": 2314,
+      "stars": 2315,
       "latest_release": "media"
     }
   }
