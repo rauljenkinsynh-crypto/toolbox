@@ -63,7 +63,7 @@ jobs:
               from scrapling.fetchers import Fetcher
               page = Fetcher.get("https://quotes.toscrape.com/")
               assert page.status == 200 and len(page.css(".quote")) == 10
-              checks["scrapling[fetchers]"] = {"status": "ok", "detail": "fetch 200, 10 quotes", "checked_at": now}
+              checks["scrapling"] = {"status": "ok", "detail": "fetch 200, 10 quotes", "checked_at": now}
           except Exception as e:
               checks["scrapling"] = {"status": "fail", "detail": str(e)[:200], "checked_at": now}
 
