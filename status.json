@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-02T09:48:58.058200Z",
+  "updated_at": "2026-12-03T14:10:56.588499Z",
   "checks": {
     "parallel": {
       "status": "ok",
       "detail": "search ok, cost $0.0000",
-      "checked_at": "2026-12-02T09:48:58.058200Z"
+      "checked_at": "2026-12-03T14:10:56.588499Z"
     },
     "gemini": {
       "status": "ok",
       "detail": "models list ok, key valid",
-      "checked_at": "2026-12-02T09:48:58.058200Z"
+      "checked_at": "2026-12-03T14:10:56.588499Z"
     },
     "scrapling": {
       "status": "ok",
       "detail": "fetch 200, 10 quotes",
-      "checked_at": "2026-12-02T09:48:58.058200Z"
+      "checked_at": "2026-12-03T14:10:56.588499Z"
     }
   },
   "github": {
