@@ -1,37 +1,37 @@
 {
-  "updated_at": "2026-12-18T21:26:24.130306Z",
+  "updated_at": "2026-12-19T03:10:39.295996Z",
   "checks": {
     "parallel": {
       "status": "ok",
       "detail": "search ok, cost $0.0000",
-      "checked_at": "2026-12-18T21:26:24.130306Z"
+      "checked_at": "2026-12-19T03:10:39.295996Z"
     },
     "gemini": {
       "status": "ok",
       "detail": "models list ok, key valid",
-      "checked_at": "2026-12-18T21:26:24.130306Z"
+      "checked_at": "2026-12-19T03:10:39.295996Z"
     },
     "scrapling": {
       "status": "ok",
       "detail": "fetch 200, 10 quotes",
-      "checked_at": "2026-12-18T21:26:24.130306Z"
+      "checked_at": "2026-12-19T03:10:39.295996Z"
     }
   },
   "github": {
     "D4Vinci/Scrapling": {
-      "stars": 109856,
+      "stars": 109879,
       "latest_release": "v0.5.4"
     },
     "google-gemini/gemini-api-cli": {
-      "stars": 5284,
+      "stars": 5296,
       "latest_release": "v0.8.0"
     },
     "TauricResearch/TradingAgents": {
-      "stars": 126684,
+      "stars": 126706,
       "latest_release": "v1.0.3"
     },
     "openbq-org/OpenBB": {
-      "stars": 76511,
+      "stars": 76525,
       "latest_release": "ODP"
     },
     "dgunning/edgartools": {
@@ -39,48 +39,57 @@
       "latest_release": "v6.7.0"
     },
     "shiyu-coder/Kronos": {
-      "stars": 50138,
+      "stars": 50160,
       "latest_release": ""
     },
     "Thysrael/Horizon": {
-      "stars": 16053,
+      "stars": 16052,
       "latest_release": ""
     },
     "Weaxs/stock-analysis-plugin": {
-      "stars": 121,
-      "latest_release": "v0.2.20"
+      "stars": null,
+      "latest_release": "",
+      "error": "HTTP Error 403: rate limit exceeded"
     },
     "TNT-Likely/PanWatch": {
-      "stars": 2698,
-      "latest_release": "0.25.0"
+      "stars": null,
+      "latest_release": "",
+      "error": "HTTP Error 403: rate limit exceeded"
     },
     "harry0703/MoneyPrinterTurbo": {
-      "stars": 149696,
-      "latest_release": "v1.3.13"
+      "stars": null,
+      "latest_release": "",
+      "error": "HTTP Error 403: rate limit exceeded"
     },
     "OpenBMB/VoxCPM": {
-      "stars": 44286,
-      "latest_release": "2.0.3"
+      "stars": null,
+      "latest_release": "",
+      "error": "HTTP Error 403: rate limit exceeded"
     },
     "Ye-Yu-Mo/chanlun_pine": {
-      "stars": 161,
-      "latest_release": ""
+      "stars": null,
+      "latest_release": "",
+      "error": "HTTP Error 403: rate limit exceeded"
     },
     "meta/astryx": {
-      "stars": 36649,
-      "latest_release": "v0.7.29"
+      "stars": null,
+      "latest_release": "",
+      "error": "HTTP Error 403: rate limit exceeded"
     },
     "agentpit-io/hunter-community": {
-      "stars": 612,
-      "latest_release": "v3.5.7"
+      "stars": null,
+      "latest_release": "",
+      "error": "HTTP Error 403: rate limit exceeded"
     },
     "nhovongoc0-max/trend-workbench": {
-      "stars": 430,
-      "latest_release": "v2.0.0"
+      "stars": null,
+      "latest_release": "",
+      "error": "HTTP Error 403: rate limit exceeded"
     },
     "CzzzzzzJ/mdldm-maitian": {
-      "stars": 3208,
-      "latest_release": "v0.5.0"
+      "stars": null,
+      "latest_release": "",
+      "error": "HTTP Error 403: rate limit exceeded"
     }
   }
 }
