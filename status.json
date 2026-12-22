@@ -1,49 +1,49 @@
 {
-  "updated_at": "2026-12-22T13:12:55.138766Z",
+  "updated_at": "2026-12-22T22:38:24.122581Z",
   "checks": {
     "parallel": {
       "status": "ok",
       "detail": "search ok, cost $0.0000",
-      "checked_at": "2026-12-22T13:12:55.138766Z"
+      "checked_at": "2026-12-22T22:38:24.122581Z"
     },
     "gemini": {
       "status": "ok",
       "detail": "models list ok, key valid",
-      "checked_at": "2026-12-22T13:12:55.138766Z"
+      "checked_at": "2026-12-22T22:38:24.122581Z"
     },
     "scrapling": {
       "status": "ok",
       "detail": "fetch 200, 10 quotes",
-      "checked_at": "2026-12-22T13:12:55.138766Z"
+      "checked_at": "2026-12-22T22:38:24.122581Z"
     }
   },
   "github": {
     "D4Vinci/Scrapling": {
-      "stars": 110234,
+      "stars": 110269,
       "latest_release": "v0.5.4"
     },
     "google-gemini/gemini-api-cli": {
-      "stars": 5596,
+      "stars": 5605,
       "latest_release": "v0.8.0"
     },
     "TauricResearch/TradingAgents": {
-      "stars": 127048,
+      "stars": 127079,
       "latest_release": "v1.0.3"
     },
     "openbq-org/OpenBB": {
-      "stars": 76775,
+      "stars": 76802,
       "latest_release": "ODP"
     },
     "dgunning/edgartools": {
-      "stars": 2990,
+      "stars": 2992,
       "latest_release": "v6.7.0"
     },
     "shiyu-coder/Kronos": {
-      "stars": 50487,
+      "stars": 50502,
       "latest_release": ""
     },
     "Thysrael/Horizon": {
-      "stars": 16148,
+      "stars": 16152,
       "latest_release": ""
     },
     "Weaxs/stock-analysis-plugin": {
@@ -51,15 +51,15 @@
       "latest_release": "v0.2.22"
     },
     "TNT-Likely/PanWatch": {
-      "stars": 2717,
+      "stars": 2718,
       "latest_release": "0.26.4"
     },
     "harry0703/MoneyPrinterTurbo": {
-      "stars": 150276,
+      "stars": 150338,
       "latest_release": "v1.3.13"
     },
     "OpenBMB/VoxCPM": {
-      "stars": 44439,
+      "stars": 44454,
       "latest_release": "2.0.3"
     },
     "Ye-Yu-Mo/chanlun_pine": {
@@ -67,19 +67,19 @@
       "latest_release": ""
     },
     "meta/astryx": {
-      "stars": 36985,
-      "latest_release": "v0.7.32"
+      "stars": 37024,
+      "latest_release": "v0.7.33"
     },
     "agentpit-io/hunter-community": {
       "stars": 606,
       "latest_release": "v3.5.7"
     },
     "nhovongoc0-max/trend-workbench": {
-      "stars": 607,
+      "stars": 606,
       "latest_release": "v3.0.0"
     },
     "CzzzzzzJ/mdldm-maitian": {
-      "stars": 3282,
+      "stars": 3289,
       "latest_release": "v0.5.0"
     }
   }
