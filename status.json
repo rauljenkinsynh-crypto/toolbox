@@ -1,34 +1,37 @@
 {
-  "updated_at": "2026-12-23T22:26:18.203745Z",
+  "updated_at": "2026-12-24T04:11:40.333026Z",
   "checks": {
     "parallel": {
       "status": "ok",
       "detail": "search ok, cost $0.0000",
-      "checked_at": "2026-12-23T22:26:18.203745Z"
+      "checked_at": "2026-12-24T04:11:40.333026Z"
     },
     "gemini": {
       "status": "ok",
       "detail": "models list ok, key valid",
-      "checked_at": "2026-12-23T22:26:18.203745Z"
+      "checked_at": "2026-12-24T04:11:40.333026Z"
     },
     "scrapling": {
       "status": "ok",
       "detail": "fetch 200, 10 quotes",
-      "checked_at": "2026-12-23T22:26:18.203745Z"
+      "checked_at": "2026-12-24T04:11:40.333026Z"
     }
   },
   "github": {
     "D4Vinci/Scrapling": {
-      "stars": 110381,
-      "latest_release": "v0.5.4"
+      "stars": null,
+      "latest_release": "",
+      "error": "HTTP Error 403: rate limit exceeded"
     },
     "google-gemini/gemini-api-cli": {
-      "stars": 5649,
-      "latest_release": "v0.8.0"
+      "stars": null,
+      "latest_release": "",
+      "error": "HTTP Error 403: rate limit exceeded"
     },
     "TauricResearch/TradingAgents": {
-      "stars": 127178,
-      "latest_release": ""
+      "stars": null,
+      "latest_release": "",
+      "error": "HTTP Error 403: rate limit exceeded"
     },
     "openbq-org/OpenBB": {
       "stars": null,
